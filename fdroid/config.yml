@@ -1,0 +1,11 @@
+repo_url: https://gramarye-os.app/fdroid/repo
+repo_name: Gramarye
+repo_description: Android apps from the Gramarye project. These are the same signed APKs as in the releases on GitHub.
+repo_icon: icon.png
+archive_older: 0
+
+keystore: {env: FDROID_KEYSTORE}
+repo_keyalias: gramarye-fdroid
+keystorepass: {env: FDROID_KEYSTORE_PASSWORD}
+keypass: {env: FDROID_KEYSTORE_PASSWORD}
+keydname: CN=Gramarye F-Droid repo, O=Gramarye

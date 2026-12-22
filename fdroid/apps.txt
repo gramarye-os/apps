@@ -1,0 +1,2 @@
+# One app per line: package name, GitHub repo, APK file name pattern, SHA-256 of its signing certificate
+com.gramaryeos.coralreef gramarye-apps/coral-reef coral-reef-*.apk 8615cbfede4d6dd9965f9a9e3a2c566328bbfeabe2d6615b812a97a3a5f2dff1
