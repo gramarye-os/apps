@@ -77,6 +77,13 @@ footer{border-top:1px solid var(--line);padding:1.75rem 0 3rem;color:var(--soft)
 <p>Add our repo to <a href="https://f-droid.org">F-Droid</a> and it will offer new versions of these apps as they come out. Coral Reef is in it now.</p>
 <p><a href="https://fdroid.link/#https://gramarye-os.app/fdroid/repo?fingerprint=014ACFE1EABBC462AE6B3F2F70A7FAA3EC55CF265DAD0645A7C2711CFB2B54D0">Add the repo</a> on your phone, or enter this address in F-Droid under Settings, Repositories:</p>
 <p style="overflow-wrap:anywhere"><code>https://gramarye-os.app/fdroid/repo?fingerprint=014ACFE1EABBC462AE6B3F2F70A7FAA3EC55CF265DAD0645A7C2711CFB2B54D0</code></p>
+<p>Some phones run an extra security check or suggest a different app when you install from outside their own store. You can continue past it.</p>
+</section>
+<section>
+<h2>Check that it's ours</h2>
+<p>We publish Coral Reef in two places: this F-Droid repo and its <a href="https://github.com/gramarye-apps/coral-reef/releases">releases on GitHub</a>. A copy from anywhere else may have been changed.</p>
+<p>Every real copy is signed with our key. <code>apksigner verify --print-certs</code> shows this SHA-256 fingerprint for the certificate:</p>
+<p style="overflow-wrap:anywhere"><code>8615cbfede4d6dd9965f9a9e3a2c566328bbfeabe2d6615b812a97a3a5f2dff1</code></p>
 </section>
 </main>
 <footer>Part of <a href="https://gramarye-os.com/">Gramarye</a>.</footer>
