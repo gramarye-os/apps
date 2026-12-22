@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gramarye apps</title>
+<meta name="description" content="Android apps from the Gramarye project.">
+<link rel="canonical" href="https://gramarye-os.app/">
+<meta property="og:title" content="Gramarye apps">
+<meta property="og:description" content="Android apps from the Gramarye project.">
+<meta property="og:url" content="https://gramarye-os.app/">
+<style>
+:root{--paper:#f5f7f4;--ink:#18231e;--soft:#53625a;--line:#cbd4cd;--panel:#e8ede8;--rubric:#a92a1c;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--paper:#111814;--ink:#e3e9e4;--soft:#9dada3;--line:#2f3b34;--panel:#1a231e;--rubric:#ff8c76}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--rubric);text-underline-offset:.18em}
+a:focus-visible{outline:3px solid var(--rubric);outline-offset:3px}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"URW Palladio L",Georgia,serif;font-weight:600;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(3rem,11vw,6rem);margin:0;letter-spacing:-.02em}
+h1::first-letter{color:var(--rubric)}
+h2{font-size:1.75rem;margin:0 0 1rem}
+h3{font-size:1.2rem;margin:0 0 .3rem}
+p{max-width:40rem;margin:0 0 1rem}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+nav a{color:var(--ink);text-decoration:none}nav a:hover{text-decoration:underline}
+nav .home{font-weight:650;margin-right:auto}
+header{padding:3.5rem 0 3rem}
+.def{color:var(--soft);font-style:italic;margin:.6rem 0 1.8rem}
+.lead{font-size:1.3rem;line-height:1.5}
+.go{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+.go a{padding:.65rem 1.1rem;border:1px solid var(--rubric);text-decoration:none;border-radius:.25rem}
+.go a:first-child{background:var(--rubric);color:var(--paper)}
+section{padding:2.75rem 0;border-top:1px solid var(--line)}
+.stack{list-style:none;margin:1.5rem 0;padding:0;border:1px solid var(--line)}
+.stack li{display:grid;grid-template-columns:13rem 1fr;gap:.25rem 1.5rem;padding:.9rem 1.1rem;border-top:1px solid var(--line)}
+.stack li:first-child{border-top:0}
+.stack .env{background:var(--panel);border-left:4px solid var(--rubric)}
+.stack span{color:var(--soft)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:32rem}
+th,td{text-align:left;padding:.7rem 1rem .7rem 0;border-bottom:1px solid var(--line)}
+th{color:var(--soft);font-weight:500}
+code{font:.92em ui-monospace,"JetBrains Mono",Menlo,monospace}
+.warn{background:var(--panel);border-left:4px solid var(--rubric);padding:1rem 1.1rem;margin:1.5rem 0 0;max-width:none}
+dl{margin:0}dt{font-weight:650}dd{margin:0 0 1rem;max-width:40rem}
+.app{padding:1.4rem 0;border-top:1px solid var(--line)}.app:first-of-type{border-top:0;padding-top:0}
+.runs{color:var(--soft);margin:0 0 .6rem}
+footer{border-top:1px solid var(--line);padding:1.75rem 0 3rem;color:var(--soft)}
+@media(max-width:36rem){.stack li{grid-template-columns:1fr}header{padding:2.5rem 0 2rem}}
+</style>
+</head>
+<body><div class="wrap">
+<nav aria-label="Main"><a class="home" href="https://gramarye-os.com/">Gramarye</a><a href="https://gramarye-os.com/#phones">Phones</a><a href="https://github.com/gramarye-os">GitHub</a></nav>
+<header>
+<h1>Apps</h1>
+<p class="lead" style="margin-top:1.4rem">Android apps from the Gramarye project. Each one says which phones it runs on.</p>
+</header>
+<main>
+<section>
+<div class="app"><h3>Tessera, Gramarye build</h3>
+<p class="runs">Pre-release. For Android phones, no root needed.</p>
+<p>Runs Linux desktop apps from Debian and Flathub as if they were Android apps, each with its own icon and window. This is our build of <a href="https://github.com/daryan044/tessera-linux">Tessera by daryan044</a>, with changes for Gramarye.</p>
+<p><a href="https://github.com/gramarye-os/tessera-linux/releases">Downloads</a></p></div>
+<div class="app"><h3>AOHP Driver</h3>
+<p class="runs">Only for Gramarye and other AOHP systems. Already installed on Gramarye.</p>
+<p>The console for the agent on your phone: start and stop its environment, keep its keys, open a terminal.</p>
+<p><a href="https://github.com/gramarye-os/aohp-driver">Source and releases</a></p></div>
+</section>
+</main>
+<footer>Part of <a href="https://gramarye-os.com/">Gramarye</a>.</footer>
+</div></body>
+</html>
